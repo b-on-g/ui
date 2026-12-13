@@ -143,6 +143,7 @@
 	pack chatmvp git \https://github.com/b-on-g/chatmvp.git
 	pack bazabench git \https://github.com/b-on-g/bazabench.git
 	pack hyperwar git \https://github.com/b-on-g/hyperwar.git
+	pack moldoist git \https://github.com/b-on-g/moldoist.git
 \/bog/ui
 	namespace \bog\ui
 \/mol
