@@ -1,6 +1,6 @@
 {
   "name": "bog_ui_app",
-  "version": "0.0.1",
+  "version": "0.0.20261221162407",
   "exports": {
     "node": {
       "import": "./node.mjs",
@@ -14,6 +14,10 @@
   "module": "./web.mjs",
   "browser": "./web.js",
   "types": "./web.d.ts",
+  "dependencies": {
+    "autoinstall": "*",
+    "jsdom": "*"
+  },
   "keywords": [
     "$bog_ui_app",
     "$bog_ui",
@@ -258,9 +262,5 @@
     "$bog_ui_app_tooltip",
     "$mol_button_open",
     "$mol_icon_upload"
-  ],
-  "dependencies": {
-    "autoinstall": "*",
-    "jsdom": "*"
-  }
+  ]
 }
