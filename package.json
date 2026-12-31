@@ -1,6 +1,6 @@
 {
   "name": "bog_ui_app",
-  "version": "0.0.20261230144639",
+  "version": "0.0.20261231145806",
   "exports": {
     "node": {
       "import": "./node.mjs",
